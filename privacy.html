@@ -133,7 +133,7 @@
     <!-- Arabic Privacy Policy -->
     <section id="arabic" class="card rtl">
       <h2>سياسة الخصوصية — تطبيق مَثَابَة (Mathaba)</h2>
-      <p><strong>تاريخ آخر تحديث:</strong> 26 نوفمبر 2026 &nbsp;|&nbsp; <strong>المطوّر:</strong> إسلام أحمد محمد</p>
+      <p><strong>تاريخ آخر تحديث:</strong> 3 ديسمبر 2026 &nbsp;|&nbsp; <strong>المطوّر:</strong> إسلام أحمد محمد</p>
       <p>
         صُمّم تطبيق <strong>مَثَابَة (Mathaba)</strong> ليكون ملاذاً هادئاً للصلاة والقرآن الكريم والأذكار بخصوصية مطلقة.
         يعمل التطبيق <strong>بالكامل بدون إنترنت (100% Offline)</strong>، ولا يطلب حتى إذن الوصول إلى الإنترنت (<code>INTERNET</code>) في نظام أندرويد.
@@ -157,12 +157,14 @@
         <li><strong>شاشة الأذان على القفل وتشغيل الصوت بالخلفية (<code>USE_FULL_SCREEN_INTENT</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> لإظهار شاشة مِحراب الأذان وتشغيل صوت المؤذّن أو التلاوات الهادئة مع إمكانية الكتم الفوري.</li>
         <li><strong>إعادة الجدولة بعد إعادة التشغيل (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> لإعادة ضبط مواقيت الأذان والويدجت تلقائياً بعد إعادة تشغيل الهاتف.</li>
         <li><strong>صوت الأذان المخصّص (اختياري):</strong> عند اختيار ملف صوتي من جهازك عبر منتقي الملفات الرسمي لنظام أندرويد، يُقرأ الملف محلياً فقط لتشغيله كأذان.</li>
+        <li><strong>الميكروفون للتسميع الصوتي الذكي (<code>RECORD_AUDIO</code>):</strong> اختياري، يُطلب فقط عند الضغط على زر التسميع الصوتي داخل المصحف؛ تُعالَج التلاوة محلياً 100% في الذاكرة المؤقتة عبر محرك الذكاء الاصطناعي المدمج على جهازك ولا تُسجَّل أو تُحفظ كملف صوتي ولا تغادر هاتفك إطلاقاً.</li>
+        <li><strong>حزمة التسميع الذكي عند الطلب (Google Play Asset Delivery):</strong> تُحمَّل مرة واحدة (~78 MB) عبر متجر Google Play فقط عند اختيارك تفعيل التسميع الصوتي، بينما يظل تطبيق مَثَابَة نفسه بدون إذن <code>INTERNET</code>.</li>
       </ul>
 
       <h3>4. حفظ الإعدادات وحذف البيانات</h3>
       <p>
-        تُحفظ إعداداتك وعلامة وقفة المصحف محلياً فقط داخل ذاكرة التطبيق الخاصة على جهازك (<code>SharedPreferences</code>).
-        بمجرد مسح بيانات التطبيق أو إلغاء تثبيته، تُحذف جميع الإعدادات المحلية نهائياً.
+        تُحفظ إعداداتك وعلامة وقفة المصحف وسجلات دقة الحفظ ونقاط التثبيت محلياً فقط داخل ذاكرة التطبيق الخاصة على جهازك (<code>SharedPreferences</code>).
+        بمجرد مسح بيانات التطبيق أو إلغاء تثبيته، تُحذف جميع الإعدادات والسجلات المحلية نهائياً.
       </p>
 
       <h3>5. خصوصية الأطفال والتواصل</h3>
@@ -175,7 +177,7 @@
     <!-- English Privacy Policy -->
     <section id="english" class="card">
       <h2>Privacy Policy — Mathaba (com.mathaba.app)</h2>
-      <p><strong>Last Updated:</strong> November 26, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> Islam Ahmed Mohamed</p>
+      <p><strong>Last Updated:</strong> December 3, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> Islam Ahmed Mohamed</p>
       <p>
         <strong>Mathaba (مَثَابَة)</strong> is built from the ground up as a <strong>100% offline</strong> Islamic prayer times, Adhan, Madinah Mushaf, Qibla, and Adhkar application.
         The app does not request the Android <code>INTERNET</code> permission and communicates with no external servers.
@@ -199,12 +201,14 @@
         <li><strong>Full-Screen Adhan &amp; Audio Playback (<code>USE_FULL_SCREEN_INTENT</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>):</strong> Used to display the full-screen Adhan sanctuary on the lock screen and play Adhan or short Quranic audio recitations in the background with instant silence controls.</li>
         <li><strong>Device Boot Rescheduling (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Automatically restores scheduled prayer alarms and home-screen widgets after a device reboot.</li>
         <li><strong>Custom Adhan Audio (Optional):</strong> If you choose a custom audio file via Android's system document picker (Storage Access Framework), the file is read locally on-device solely for Adhan playback.</li>
+        <li><strong>On-Device Microphone (<code>RECORD_AUDIO</code>):</strong> Optional, requested only when you tap the AI voice recitation button inside the Mushaf; audio is processed 100% locally in ephemeral memory via the embedded on-device AI engine, never recorded or saved to disk, and never leaves your phone.</li>
+        <li><strong>Optional On-Demand AI Recitation Pack (Google Play Asset Delivery):</strong> Downloaded once (~78 MB) through Google Play only if you choose to enable AI voice recitation, while Mathaba itself retains zero <code>INTERNET</code> permission.</li>
       </ul>
 
       <h3>4. Local Storage &amp; Data Deletion</h3>
       <p>
-        App preferences, selected city, calculation settings, and Mushaf reading bookmarks are stored strictly locally on your device in private app storage (<code>SharedPreferences</code>).
-        Clearing app data or uninstalling Mathaba permanently deletes all locally stored preferences.
+        App preferences, selected city, calculation settings, Mushaf reading bookmarks, and local Hifz accuracy records &amp; fixation dots are stored strictly locally on your device in private app storage (<code>SharedPreferences</code>).
+        Clearing app data or uninstalling Mathaba permanently deletes all locally stored preferences and records.
       </p>
 
       <h3>5. Children's Privacy &amp; Contact</h3>
